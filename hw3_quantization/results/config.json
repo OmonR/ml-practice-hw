@@ -1,0 +1,16 @@
+{
+ "n_points": 12000,
+ "n_test": 2000,
+ "codebook_counts": [
+  2,
+  4,
+  8
+ ],
+ "codebook_size": 256,
+ "aq_iter": 6,
+ "tq_iter": 6,
+ "opq_iter": 6,
+ "beam_size": 8,
+ "kmeans_iter": 25,
+ "seed": 0
+}

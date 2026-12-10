@@ -1,0 +1,20 @@
+{
+ "data_dir": "data/hw1",
+ "ftc_metadata": "data/hw1/ftc/metadata.csv",
+ "output_dir": "hw1_fraud_calls/results",
+ "models": [
+  "electra-small",
+  "deberta-v3-xsmall"
+ ],
+ "n_train": 3000,
+ "n_val": 600,
+ "n_test": 1500,
+ "max_turns": 8,
+ "max_length": 128,
+ "n_stages": 3,
+ "epochs_per_stage": 2,
+ "pseudo_rounds": 2,
+ "seed": 0,
+ "quick": false,
+ "control_only": false
+}

@@ -1,0 +1,28 @@
+[project]
+name = "ml-practice-hw"
+version = "0.1.0"
+description = "Домашние задания по курсу «Практика машинного обучения»"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["*.ipynb", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "NPY", "RUF"]
+ignore = [
+    "N803",  # имена аргументов вроде X — стандарт для ML-кода
+    "N806",  # переменные вроде X, R, G — стандарт для линейной алгебры
+    "RUF001", "RUF002", "RUF003",  # кириллица в строках и комментариях — это нормально
+    "SIM905",  # длинный список слов читается лучше как строка со split()
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["quantization", "vector_datasets", "crowd", "fraudcalls", "run_experiments"]
+
+[tool.pytest.ini_options]
+pythonpath = ["hw1_fraud_calls", "hw2_crowd_aggregation", "hw3_quantization"]
+testpaths = ["hw1_fraud_calls/tests", "hw2_crowd_aggregation/tests", "hw3_quantization/tests"]
+markers = ["slow: тесты, которым нужны веса моделей"]
+addopts = "-q"
